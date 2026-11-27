@@ -3,7 +3,7 @@
         <img src="https://img.shields.io/badge/Written%20in-HTML%20%7C%20CSS%20%7C%20JavaScriopt-red?style=flat" alt="GitHub Written in" />&nbsp;&nbsp;&nbsp; 
     </a>
     <a href="https://github.com/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions/commits/main">
-        <img src="" alt="GitHub last commit">&nbsp;&nbsp;&nbsp;
+        <img src="https://img.shields.io/github/last-commit/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions?color=brightgreen?style=flat" alt="GitHub last commit">&nbsp;&nbsp;&nbsp;
     </a>
 </p>
 
