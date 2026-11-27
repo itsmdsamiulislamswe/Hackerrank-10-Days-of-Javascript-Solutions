@@ -1,3 +1,9 @@
+<p align="center">
+    <a href="https://shields.io/">
+    <img alt="Static Badge" src="https://img.shields.io/badge/Written%20in-HTML%20%7C%20CSS%20%7C%20JavaScriopt-red?style=flat" alt="GitHub Written in" />
+</a>
+</p>
+
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
 
 <p align="center">
