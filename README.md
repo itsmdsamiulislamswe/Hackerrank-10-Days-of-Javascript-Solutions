@@ -9,7 +9,7 @@
        <img src="https://hits.sh/github.com/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions.svg?label=Views&color=007ec6" alt="GitHub Repository Views">
     </a>
     <a href="">
-        <ima sre="https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee">
+        <ima sre="https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee alt="Buy Me A Coffee">
     </a>
 </p>
 
