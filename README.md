@@ -11,7 +11,7 @@
     <!-- <a href="">
         <ima sre="https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee alt="Buy Me A Coffee">
     </a> -->
-    [!["Buy Me A Coffee"](https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee)](https://buymeacoffee.com/pavith_db)
+    <!-- [!["Buy Me A Coffee"](https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee)](https://buymeacoffee.com/pavith_db) -->
 </p>
 
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
