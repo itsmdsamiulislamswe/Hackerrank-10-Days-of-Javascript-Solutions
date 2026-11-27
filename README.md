@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="https://www.hackerrank.com/">
-        <img src="./assets/images/hackerrank.png"> alt="">
+        <img src="./assets/images/hackerrank.png" alt="">
     </a>
 </p>
 
