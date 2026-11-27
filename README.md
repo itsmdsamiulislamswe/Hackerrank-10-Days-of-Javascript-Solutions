@@ -5,9 +5,10 @@
     <a href="https://github.com/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions/commits/main">
         <img src="https://img.shields.io/github/last-commit/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions?color=brightgreen?style=flat" alt="GitHub last commit">
     </a>
-    <a href="">
+    <a href="https://hits.sh/github.com/">
        <img src="https://hits.sh/github.com/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions.svg?label=Views&color=007ec6" alt="GitHub Repository Views">
     </a>
+
 </p>
 
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
