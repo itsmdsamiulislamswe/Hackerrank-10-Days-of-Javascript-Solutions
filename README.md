@@ -1,13 +1,16 @@
 <p align="center">
     <a href="https://shields.io/">
-    <img alt="Static Badge" src="https://img.shields.io/badge/Written%20in-HTML%20%7C%20CSS%20%7C%20JavaScriopt-red?style=flat" alt="GitHub Written in" />
-</a>
+        <img src="https://img.shields.io/badge/Written%20in-HTML%20%7C%20CSS%20%7C%20JavaScriopt-red?style=flat" alt="GitHub Written in" />
+    </a>
+    <a href="https://github.com/itsmdsamiulislamswe/Hackerrank-10-Days-of-Javascript-Solutions/commits/main">
+        <img src="">
+    </a>
 </p>
 
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
 
 <p align="center">
-    <a href="https://www.hackerrank.com/">
+    <a href="https://www.hackerrank.com">
         <img src="./assets/images/hackerrank.png" alt="">
     </a>
 </p>
