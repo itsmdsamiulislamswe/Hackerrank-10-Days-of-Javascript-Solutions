@@ -37,7 +37,7 @@
 </p>
 
 
-<p align="center">The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
+<p>The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
 
 
 | Challenge | Solution |
