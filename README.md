@@ -37,6 +37,9 @@
 </p>
 
 
+<p align="center">The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
+
+
 | Challenge | Solution |
 | --- | --- |
 | Day 0: Hello, World! | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |
