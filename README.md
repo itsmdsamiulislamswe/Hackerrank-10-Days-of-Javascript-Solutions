@@ -40,7 +40,7 @@
 | Challenge | Solution |
 | --- | --- |
 | Day 0: Hello, World! | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |
-| Day 0: Data Types | [Solution](solutions/Day0_DataTypes) |
+| Day 0: Data Types | [Solution](day-00/day-00-data-types/day-00-data-types.js) |
 | Day 1: Arithmetic Operators | [Solution](solutions/Day1_ArithmeticOperators) |
 | Day 1: Functions | [Solution](solutions/Day1_Functions) |
 | Day 1: Let and Const | [Solution](solutions/Day1_LetandConst) |
