@@ -76,9 +76,24 @@
 
 
 
-
-
-
+<h3 align="center">☕ Find Me Online</h3>
+<p align="center">
+    <a href="https://www.linkedin.com/in/itsmdsamiulislamswe" target="_blank">
+        <img src="./assets/social-icons/linkedin-icon-96.png" height="50" width="50" alt="LinkedIn"/>
+    </a>
+    <a href="https://discord.gg/itsmdsamiulislamswe" target="_blank">
+        <img src="./assets/social-icons/discord-icon-96.png" height="50" width="50" alt="Discord"/>
+    </a>
+    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam" target="_blank">
+        <img src="./assets/social-icons/hackerrank-icon-96.png" height="50" width="50" alt="Hackerrank"/>
+    </a>
+    <a href="https://leetcode.com/u/itsmdsamiulislamswe" target="_blank">
+        <img src="./assets/social-icons/leetcode-icon-96.png" height="50" width="50" alt="Leetcode"/>
+    </a>
+    <a href="mailto:md.samiulislam.swe@gmail.com" target="_blank">
+        <img src="./assets/social-icons/gmail-icon-96.png" height="50" width="50" alt="Gmail"/>
+    </a>
+</p>
 
 
 
