@@ -11,7 +11,6 @@
     <a href="https://www.supportkori.com/itsmdsamiulislamswe">
         <img src="https://img.shields.io/badge/-buy_me_a%C2%A0coffee-gray?logo=buy-me-a-coffee" alt="Buy Me A Coffee" />
     </a>
-    <!-- ![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/itsmdsamiulislamswe)  -->
 </p>
 
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
@@ -25,6 +24,12 @@
 <h2>Description</h2>
 
 <p>Complete solutions and notes for HackerRank's 10 Days of JavaScript track. Covers core JS concepts, clean ES6+ implementations, and structured problem-solving practice by MD Samiul Islam for web development and coding fundamentals.</p>
+
+<p align="center">
+    <a href="">
+        <img src="">
+    </a>
+</p>
 
 
 
