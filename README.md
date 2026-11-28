@@ -30,7 +30,7 @@
 <p>Complete solutions and notes for HackerRank's 10 Days of JavaScript track. Covers core JS concepts, clean ES6+ implementations, and structured problem-solving practice by MD Samiul Islam for web development and coding fundamentals.</p>
 
 
-<h2>HackerRank 10 Days of JavaScript Badge</h2>
+<h2 align="center">HackerRank 10 Days of JavaScript Badge</h2>
 
 
 <p align="center">
