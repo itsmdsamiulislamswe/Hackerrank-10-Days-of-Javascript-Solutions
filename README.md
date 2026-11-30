@@ -19,7 +19,7 @@
 
 <p align="center">
     <a href="https://www.hackerrank.com">  <!-- /profile/itsmdsamiulislam -->
-        <img src="./assets/images/hackerrank.png" alt="Hackerrank">
+        <img src="./assets/images/hackerrank-icon-96.png" alt="Hackerrank">
     </a>
 </p>
 
