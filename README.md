@@ -18,7 +18,7 @@
 
 
 <p align="center">
-    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam">
+    <a href="https://www.hackerrank.com">  <!-- /profile/itsmdsamiulislam -->
         <img src="./assets/images/hackerrank.png" alt="Hackerrank">
     </a>
 </p>
@@ -86,7 +86,7 @@
     <a href="https://discord.gg/itsmdsamiulislamswe" target="_blank">
         <img src="./assets/social-icons/discord-icon-96.png" height="40" width="40" alt="Discord"/>
     </a>
-    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam" target="_blank">
+    <a href="https://www.hackerrank.com" target="_blank">  <!-- /profile/itsmdsamiulislam -->
         <img src="./assets/social-icons/hackerrank-icon-96.png" height="40" width="40" alt="Hackerrank"/>
     </a>
     <a href="https://leetcode.com/u/itsmdsamiulislamswe" target="_blank">
