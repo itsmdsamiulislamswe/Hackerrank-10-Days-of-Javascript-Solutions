@@ -49,7 +49,7 @@
 | Day 0: Data Types | [Solution](day-00/day-00-data-types/day-00-data-types.js) |
 | Day 1: Arithmetic Operators | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) |
 | Day 1: Functions | [Solution](day-01/day-01-functions/day-01-functions.js) |
-| Day 1: Let and Const | [Solution](day-01/day-01-let-and-const/) |
+| Day 1: Let and Const | [Solution](day-01/day-01-let-and-const/day-01-let-and-const.js) |
 | Day 2: Conditional Statements: If-Else | [Solution](solutions/Day2_ConditionalStatementsIfElse) |
 | Day 2: Conditional Statements: Switch | [Solution](solutions/Day2_ConditionalStatementsSwitch) |
 | Day 2: Loops | [Solution](solutions/Day2_Loops) |
