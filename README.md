@@ -47,7 +47,7 @@
 | --- | --- |
 | Day 0: Hello, World! | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |
 | Day 0: Data Types | [Solution](day-00/day-00-data-types/day-00-data-types.js) |
-| Day 1: Arithmetic Operators | [Solution](solutions/Day1_ArithmeticOperators) |
+| Day 1: Arithmetic Operators | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) |
 | Day 1: Functions | [Solution](solutions/Day1_Functions) |
 | Day 1: Let and Const | [Solution](solutions/Day1_LetandConst) |
 | Day 2: Conditional Statements: If-Else | [Solution](solutions/Day2_ConditionalStatementsIfElse) |
