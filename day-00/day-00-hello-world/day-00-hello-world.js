@@ -1,6 +1,5 @@
 /*
- Title      : Day 0: Hello, World!
- Domain     : Tutorials  (10 Days of JavaScript)
+ Title      : Day 00: Hello, World!
  Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
  Created    : 28 November 2026
 */
