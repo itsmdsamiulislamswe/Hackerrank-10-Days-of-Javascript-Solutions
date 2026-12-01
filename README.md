@@ -52,7 +52,7 @@
 | Day 1: Let and Const | [Solution](day-01/day-01-let-and-const/day-01-let-and-const.js) |
 | Day 2: Conditional Statements: If-Else | [Solution](day-02/day-02-conditional-statements-if-else/day-02-conditional-statements-if-else.js) |
 | Day 2: Conditional Statements: Switch | [Solution](day-02/day-02-conditional-statements-switch/day-02-conditional-statements-switch.js) |
-| Day 2: Loops | [Solution](solutions/Day2_Loops) |
+| Day 2: Loops | [Solution](day-02/day-02-loops/day-02-loops.js) |
 | Day 3: Arrays | [Solution](solutions/Day3_Arrays) |
 | Day 3: Try, Catch, and Finally | [Solution](solutions/Day3_TryCatchandFinally) |
 | Day 3: Throw | [Solution](solutions/Day3_Throw) |
