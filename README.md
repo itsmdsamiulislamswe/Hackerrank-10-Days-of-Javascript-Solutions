@@ -53,9 +53,9 @@
 | Day 2: Conditional Statements: If-Else | [Solution](day-02/day-02-conditional-statements-if-else/day-02-conditional-statements-if-else.js) |
 | Day 2: Conditional Statements: Switch | [Solution](day-02/day-02-conditional-statements-switch/day-02-conditional-statements-switch.js) |
 | Day 2: Loops | [Solution](day-02/day-02-loops/day-02-loops.js) |
-| Day 3: Arrays | [Solution](solutions/Day3_Arrays) |
-| Day 3: Try, Catch, and Finally | [Solution](solutions/Day3_TryCatchandFinally) |
-| Day 3: Throw | [Solution](solutions/Day3_Throw) |
+| Day 3: Arrays | [Solution](day-03/day-03-arrays/day-03-arrays.js) |
+| Day 3: Try, Catch, and Finally | [Solution]() |
+| Day 3: Throw | [Solution](day-03/day-03-throw/day-03-throw.js) |
 | Day 4: Create a Rectangle Object | [Solution](solutions/Day4_CreateaRectangleObject) |
 | Day 4: Count Objects | [Solution](solutions/Day4_CountObjects) |
 | Day 4: Classes | [Solution](solutions/Day4_Classes) |
