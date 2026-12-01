@@ -1,5 +1,5 @@
 /*
- Title      : Day 01: Let and Const
+ Title      : Day 2: Loops
  Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
  Created    : 01 December 2026
 */
@@ -17,4 +17,11 @@ function vowelsAndConsonants(s) {
 			console.log(s[j]);
 		}
 	}
+}
+
+
+function main() {
+    const s = readLine();
+    
+    vowelsAndConsonants(s);
 }

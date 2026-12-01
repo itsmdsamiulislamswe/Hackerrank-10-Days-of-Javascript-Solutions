@@ -18,3 +18,9 @@ function greeting(parameterVariable) {
     // Write a line of code that prints parameterVariable to stdout using console.log:
     console.log(parameterVariable);
 }
+
+function main() {
+    const parameterVariable = readLine();
+    
+    greeting(parameterVariable);
+}

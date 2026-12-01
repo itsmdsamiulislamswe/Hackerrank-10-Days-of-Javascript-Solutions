@@ -1,5 +1,5 @@
 /*
- Title      : Day 01: Let and Const
+ Title      : Day 2: Conditional Statements: If-Else
  Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
  Created    : 01 December 2026
 */
@@ -40,4 +40,11 @@ function getGrade(score)
     }
     
     return grade;
+}
+
+
+function main() {
+    const score = +(readLine());
+    
+    console.log(getGrade(score));
 }

@@ -1,5 +1,5 @@
 /*
- Title      : Day 01: Let and Const
+ Title      : Day 3: Arrays
  Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
  Created    : 01 December 2026
 */

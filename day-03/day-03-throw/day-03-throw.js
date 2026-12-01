@@ -1,5 +1,5 @@
 /*
- Title      : Day 01: Let and Const
+ Title      : Day 3: Throw
  Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
  Created    : 01 December 2026
 */
@@ -17,4 +17,18 @@ function isPositive(a) {
         {
             throw new Error("Negative Error");
         }
+}
+
+function main() {
+    const n = +(readLine());
+    
+    for (let i = 0; i < n; i++) {
+        const a = +(readLine());
+    
+        try {
+            console.log(isPositive(a));
+        } catch (e) {
+            console.log(e.message);
+        }
+    }
 }
