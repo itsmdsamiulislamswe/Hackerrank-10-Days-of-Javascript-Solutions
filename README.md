@@ -74,7 +74,9 @@
 
 
 
-
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=Hackerrank-10-Days-of-Javascript-Solutions&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Activity Chart" />
+</p>
 
 
 
