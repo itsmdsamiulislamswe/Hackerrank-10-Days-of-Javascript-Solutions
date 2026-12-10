@@ -43,8 +43,8 @@
 <p>The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
 
 
-| Day | Solution | Points |
-| --- | --- | --- |
+| Day |  Challenge | Solution | Points |
+| --- | --- | --- | :---: |
 | Day 0: [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |   10   |
 | Day 0: [Data Types]() | [Solution](day-00/day-00-data-types/day-00-data-types.js) |  |
 | Day 1: Arithmetic Operators | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) |  |
