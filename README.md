@@ -45,20 +45,20 @@
 
 | Day |  Challenge | Solution | Points |
 | --- | --- | --- | :---: |
-| Day 0 | [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) | 10 |
-| Day 0 | [Data Types](https://www.hackerrank.com/challenges/js10-data-types/problem) | [Solution](day-00/day-00-data-types/day-00-data-types.js) | 10 |
-| Day 1 | [Arithmetic Operators](https://www.hackerrank.com/challenges/js10-arithmetic-operators/problem) | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) | 10 |
-| Day 1 | [Functions](https://www.hackerrank.com/challenges/js10-function/problem) | [Solution](day-01/day-01-functions/day-01-functions.js) | 10 |
-| Day 1 | [Let and Const](https://www.hackerrank.com/challenges/js10-let-and-const/problem) | [Solution](day-01/day-01-let-and-const/day-01-let-and-const.js) | 10 |
-| Day 2 | [Conditional Statements: If-Else](https://www.hackerrank.com/challenges/js10-if-else/problem) | [Solution](day-02/day-02-conditional-statements-if-else/day-02-conditional-statements-if-else.js) | 10 |
-| Day 2 | [Conditional Statements: Switch](https://www.hackerrank.com/challenges/js10-switch/problem) | [Solution](day-02/day-02-conditional-statements-switch/day-02-conditional-statements-switch.js) | 10 |
-| Day 2 | [Loops](https://www.hackerrank.com/challenges/js10-loops/problem) | [Solution](day-02/day-02-loops/day-02-loops.js) | 10 |
-| Day 3 | [Arrays](https://www.hackerrank.com/challenges/js10-arrays/problem) | [Solution](day-03/day-03-arrays/day-03-arrays.js) | 15 |
-| Day 3 | [Try, Catch, and Finally](https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem) | [Solution](day-03/day-03-try-catch-and-finally/day-03-try-catch-and-finally.js) | 15 |
-| Day 3 | [Throw](https://www.hackerrank.com/challenges/js10-throw/problem) | [Solution](day-03/day-03-throw/day-03-throw.js) | 15 |
+| Day 0 | [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | [Solution](day-00/hello-world/hello-world.js) | 10 |
+| Day 0 | [Data Types](https://www.hackerrank.com/challenges/js10-data-types/problem) | [Solution](day-00/data-types/data-types.js) | 10 |
+| Day 1 | [Arithmetic Operators](https://www.hackerrank.com/challenges/js10-arithmetic-operators/problem) | [Solution](day-01/arithmetic-operators/arithmetic-operators.js) | 10 |
+| Day 1 | [Functions](https://www.hackerrank.com/challenges/js10-function/problem) | [Solution](day-01/functions/functions.js) | 10 |
+| Day 1 | [Let and Const](https://www.hackerrank.com/challenges/js10-let-and-const/problem) | [Solution](day-01/let-and-const/let-and-const.js) | 10 |
+| Day 2 | [Conditional Statements: If-Else](https://www.hackerrank.com/challenges/js10-if-else/problem) | [Solution](day-02/conditional-statements-if-else/conditional-statements-if-else.js) | 10 |
+| Day 2 | [Conditional Statements: Switch](https://www.hackerrank.com/challenges/js10-switch/problem) | [Solution](day-02/conditional-statements-switch/conditional-statements-switch.js) | 10 |
+| Day 2 | [Loops](https://www.hackerrank.com/challenges/js10-loops/problem) | [Solution](day-02/loops/loops.js) | 10 |
+| Day 3 | [Arrays](https://www.hackerrank.com/challenges/js10-arrays/problem) | [Solution](day-03/arrays/arrays.js) | 15 |
+| Day 3 | [Try, Catch, and Finally](https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem) | [Solution](day-03/try-catch-and-finally/try-catch-and-finally.js) | 15 |
+| Day 3 | [Throw](https://www.hackerrank.com/challenges/js10-throw/problem) | [Solution](day-03/throw/throw.js) | 15 |
 | Day 4 | [Create a Rectangle Object](https://www.hackerrank.com/challenges/js10-objects/problem) | [Solution](solutions/Day4_CreateaRectangleObject) | 15 |
-| Day 4 | [Count Objects](https://www.hackerrank.com/challenges/js10-count-objects/problem) | [Solution](day-04/day-04-count-objects/day-04-count-objects.js) | 15 |
-| Day 4 | [Classes](https://www.hackerrank.com/challenges/js10-class/problem) | [Solution](day-04/day-04-classes/day-04-classes.js) | 15 |
+| Day 4 | [Count Objects](https://www.hackerrank.com/challenges/js10-count-objects/problem) | [Solution](day-04/count-objects/count-objects.js) | 15 |
+| Day 4 | [Classes](https://www.hackerrank.com/challenges/js10-class/problem) | [Solution](day-04/classes/classes.js) | 15 |
 | Day 5 | [Inheritance](https://www.hackerrank.com/challenges/js10-inheritance/problem) | [Solution](solutions/Day5_Inheritance) | 15 |
 | Day 5 | [Template Literals](https://www.hackerrank.com/challenges/js10-template-literals/problem) | [Solution](solutions/Day5_TemplateLiterals) | 15 |
 | Day 5 | [Arrow Functions](https://www.hackerrank.com/challenges/js10-arrows/problem) | [Solution](solutions/Day5_ArrowFunctions) | 15 |
