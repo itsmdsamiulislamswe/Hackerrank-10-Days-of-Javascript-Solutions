@@ -56,20 +56,20 @@
 | Day 3 | [Arrays](https://www.hackerrank.com/challenges/js10-arrays/problem) | [Solution](day-03/arrays/arrays.js) | 15 |
 | Day 3 | [Try, Catch, and Finally](https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem) | [Solution](day-03/try-catch-and-finally/try-catch-and-finally.js) | 15 |
 | Day 3 | [Throw](https://www.hackerrank.com/challenges/js10-throw/problem) | [Solution](day-03/throw/throw.js) | 15 |
-| Day 4 | [Create a Rectangle Object](https://www.hackerrank.com/challenges/js10-objects/problem) | [Solution](solutions/Day4_CreateaRectangleObject) | 15 |
+| Day 4 | [Create a Rectangle Object](https://www.hackerrank.com/challenges/js10-objects/problem) | [Solution](day-04/create-a-rectangle-object/create-a-rectangle-object.js) | 15 |
 | Day 4 | [Count Objects](https://www.hackerrank.com/challenges/js10-count-objects/problem) | [Solution](day-04/count-objects/count-objects.js) | 15 |
 | Day 4 | [Classes](https://www.hackerrank.com/challenges/js10-class/problem) | [Solution](day-04/classes/classes.js) | 15 |
-| Day 5 | [Inheritance](https://www.hackerrank.com/challenges/js10-inheritance/problem) | [Solution](solutions/Day5_Inheritance) | 15 |
-| Day 5 | [Template Literals](https://www.hackerrank.com/challenges/js10-template-literals/problem) | [Solution](solutions/Day5_TemplateLiterals) | 15 |
-| Day 5 | [Arrow Functions](https://www.hackerrank.com/challenges/js10-arrows/problem) | [Solution](solutions/Day5_ArrowFunctions) | 15 |
-| Day 6 | [Bitwise Operators](https://www.hackerrank.com/challenges/js10-bitwise/problem) | [Solution](solutions/Day6_BitwiseOperators) | 15 |
-| Day 6 | [JavaScript Dates](https://www.hackerrank.com/challenges/js10-date/problem) | [Solution](solutions/Day6_JavaScriptDates) | 15 |
-| Day 7 | [Regular Expressions I](https://www.hackerrank.com/challenges/js10-regexp-1/problem) | [Solution](solutions/Day7_RegularExpressionsI) | 15 |
-| Day 7 | [Regular Expressions II](https://www.hackerrank.com/challenges/js10-regexp-2/problem) | [Solution](solutions/Day7_RegularExpressionsII) | 15 |
-| Day 7 | [Regular Expressions III](https://www.hackerrank.com/challenges/js10-regexp-3/problem) | [Solution](solutions/Day7_RegularExpressionsIII) | 15 |
-| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | [Solution](solutions/Day8_CreateaButton) | 20 |
-| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | [Solution](solutions/Day8_ButtonsContainer) | 25 |
-| Day 9 | [Binary Calculator](https://www.hackerrank.com/challenges/js10-binary-calculator?hr_b=1) | [Solution](solutions/Day9_BinaryCalculator) | 30 |
+| Day 5 | [Inheritance](https://www.hackerrank.com/challenges/js10-inheritance/problem) | [Solution](day-05/inheritance/inheritance.js) | 15 |
+| Day 5 | [Template Literals](https://www.hackerrank.com/challenges/js10-template-literals/problem) | [Solution](day-05/template-literals/template-literals.js) | 15 |
+| Day 5 | [Arrow Functions](https://www.hackerrank.com/challenges/js10-arrows/problem) | [Solution](day-05/arrow-functions/arrow-functions.js) | 15 |
+| Day 6 | [Bitwise Operators](https://www.hackerrank.com/challenges/js10-bitwise/problem) | [Solution](day-06/bitwise-operaters/bitwise-operaters.js) | 15 |
+| Day 6 | [JavaScript Dates](https://www.hackerrank.com/challenges/js10-date/problem) | [Solution](day-06/javascript-dates/javascript-dates.js) | 15 |
+| Day 7 | [Regular Expressions I](https://www.hackerrank.com/challenges/js10-regexp-1/problem) | [Solution](day-07/regular-expressions-i/regular-expressions-i.js) | 15 |
+| Day 7 | [Regular Expressions II](https://www.hackerrank.com/challenges/js10-regexp-2/problem) | [Solution](day-07/regular-expressions-ii/regular-expressions-ii.js) | 15 |
+| Day 7 | [Regular Expressions III](https://www.hackerrank.com/challenges/js10-regexp-3/problem) | [Solution](day-07/regular-expressions-iii/regular-expressions-iii.js) | 15 |
+| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | [Solution](day-08/create-a-button/create-a-button.js) | 20 |
+| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | [Solution](day-08/buttons-conteiner/buttons-conteiner.js) | 25 |
+| Day 9 | [Binary Calculator](https://www.hackerrank.com/challenges/js10-binary-calculator?hr_b=1) | [Solution](day-09/binary-calculator/binary-calculator.js) | 30 |
 
 
 
