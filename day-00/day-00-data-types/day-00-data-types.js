@@ -1,7 +1,7 @@
 /*
- Title      : Day 00: Data Types
- Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
- Created    : 28 November 2026
+    Title      : Day 00: Data Types
+    Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
+    Created    : 28 November 2026
 */
 
 function performOperation(secondInteger, secondDecimal, secondString) {
@@ -16,7 +16,7 @@ function performOperation(secondInteger, secondDecimal, secondString) {
     
     // Write code that uses console.log to print the sum of the 'firstInteger' and 'secondInteger' (converted to a Number        type) on a new line.
     console.log(parseInt(firstInteger) + parseInt(secondInteger));
-       
+
     // Write code that uses console.log to print the sum of 'firstDecimal' and 'secondDecimal' (converted to a Number            type) on a new line.
     console.log(parseFloat(firstDecimal) + parseFloat(secondDecimal));
     

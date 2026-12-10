@@ -1,7 +1,7 @@
 /*
- Title      : Day 2: Conditional Statements: If-Else
- Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
- Created    : 01 December 2026
+    Title      : Day 2: Conditional Statements: If-Else
+    Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
+    Created    : 01 December 2026
 */
 
 function getGrade(score)

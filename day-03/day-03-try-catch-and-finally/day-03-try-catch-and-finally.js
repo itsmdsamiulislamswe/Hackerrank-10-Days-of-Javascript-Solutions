@@ -1,7 +1,7 @@
 /*
- Title      : Day 3: Try, Catch, and Finally
- Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
- Created    : 01 December 2026
+    Title      : Day 3: Try, Catch, and Finally
+    Auther     : MD Samiul Islam  (itsmdsamiulislamswe)
+    Created    : 01 December 2026
 */
 
 function reverseString(s) {
