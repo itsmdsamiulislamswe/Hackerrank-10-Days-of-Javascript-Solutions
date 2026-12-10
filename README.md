@@ -43,33 +43,32 @@
 <p>The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
 
 
-| Challenge | Solution |
-| --- | --- |
-| Day 0: Hello, World! | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |
-| Day 0: Data Types | [Solution](day-00/day-00-data-types/day-00-data-types.js) |
-| Day 1: Arithmetic Operators | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) |
-| Day 1: Functions | [Solution](day-01/day-01-functions/day-01-functions.js) |
-| Day 1: Let and Const | [Solution](day-01/day-01-let-and-const/day-01-let-and-const.js) |
-| Day 2: Conditional Statements: If-Else | [Solution](day-02/day-02-conditional-statements-if-else/day-02-conditional-statements-if-else.js) |
-| Day 2: Conditional Statements: Switch | [Solution](day-02/day-02-conditional-statements-switch/day-02-conditional-statements-switch.js) |
-| Day 2: Loops | [Solution](day-02/day-02-loops/day-02-loops.js) |
-| Day 3: Arrays | [Solution](day-03/day-03-arrays/day-03-arrays.js) |
-| Day 3: Try, Catch, and Finally | [Solution]() |
-| Day 3: Throw | [Solution](day-03/day-03-throw/day-03-throw.js) |
-| Day 4: Create a Rectangle Object | [Solution](solutions/Day4_CreateaRectangleObject) |
-| Day 4: Count Objects | [Solution](solutions/Day4_CountObjects) |
-| Day 4: Classes | [Solution](solutions/Day4_Classes) |
-| Day 5: Inheritance | [Solution](solutions/Day5_Inheritance) |
-| Day 5: Template Literals | [Solution](solutions/Day5_TemplateLiterals) |
-| Day 5: Arrow Functions | [Solution](solutions/Day5_ArrowFunctions) |
-| Day 6: Bitwise Operators | [Solution](solutions/Day6_BitwiseOperators) |
-| Day 6: JavaScript Dates | [Solution](solutions/Day6_JavaScriptDates) |
-| Day 7: Regular Expressions I | [Solution](solutions/Day7_RegularExpressionsI) |
-| Day 7: Regular Expressions II | [Solution](solutions/Day7_RegularExpressionsII) |
-| Day 7: Regular Expressions III | [Solution](solutions/Day7_RegularExpressionsIII) |
-| Day 8: Create a Button | [Solution](solutions/Day8_CreateaButton) |
-| Day 8: Buttons Container | [Solution](solutions/Day8_ButtonsContainer) |
-| Day 9: Binary Calculator | [Solution](solutions/Day9_BinaryCalculator) |
+| Day | Solution | Points |
+| --- | --- | --- |
+| Day 0: [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | [Solution](day-00/day-00-hello-world/day-00-hello-world.js) |   10   |
+| Day 0: [Data Types]() | [Solution](day-00/day-00-data-types/day-00-data-types.js) |  |
+| Day 1: Arithmetic Operators | [Solution](day-01/day-01-arithmetic-operators/day-01-arithmetic-operators.js) |  |
+| Day 1: Functions | [Solution](day-01/day-01-functions/day-01-functions.js) |  |
+| Day 1: Let and Const | [Solution](day-01/day-01-let-and-const/day-01-let-and-const.js) |  |
+| Day 2: Conditional Statements: Switch | [Solution](day-02/day-02-conditional-statements-switch/day-02-conditional-statements-switch.js) |  |
+| Day 2: Loops | [Solution](day-02/day-02-loops/day-02-loops.js) |  |
+| Day 3: Arrays | [Solution](day-03/day-03-arrays/day-03-arrays.js) |  |
+| Day 3: Try, Catch, and Finally | [Solution]() |  |
+| Day 3: Throw | [Solution](day-03/day-03-throw/day-03-throw.js) |  |
+| Day 4: Create a Rectangle Object | [Solution](solutions/Day4_CreateaRectangleObject) |  |
+| Day 4: Count Objects | [Solution](day-04/day-04-count-objects/day-04-count-objects.js) |  |
+| Day 4: Classes | [Solution](day-04/day-04-classes/day-04-classes.js) |  |
+| Day 5: Inheritance | [Solution](solutions/Day5_Inheritance) |  |
+| Day 5: Template Literals | [Solution](solutions/Day5_TemplateLiterals) |  |
+| Day 5: Arrow Functions | [Solution](solutions/Day5_ArrowFunctions) |  |
+| Day 6: Bitwise Operators | [Solution](solutions/Day6_BitwiseOperators) |  |
+| Day 6: JavaScript Dates | [Solution](solutions/Day6_JavaScriptDates) |  |
+| Day 7: Regular Expressions I | [Solution](solutions/Day7_RegularExpressionsI) |  |
+| Day 7: Regular Expressions II | [Solution](solutions/Day7_RegularExpressionsII) |  |
+| Day 7: Regular Expressions III | [Solution](solutions/Day7_RegularExpressionsIII) |  |
+| Day 8: Create a Button | [Solution](solutions/Day8_CreateaButton) |  |
+| Day 8: Buttons Container | [Solution](solutions/Day8_ButtonsContainer) |  |
+| Day 9: Binary Calculator | [Solution](solutions/Day9_BinaryCalculator) |  |
 
 
 
