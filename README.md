@@ -35,7 +35,7 @@
 
 <p align="center">
     <a href="https://www.hackerrank.com">
-        <img src="./assets/badge/hackerrank-10-days-solutions-of-js.png" alt="10-Days-of-Javascript-Solutions-Badge" width="400">
+        <img src="./assets/badges/hackerrank-10-days-solutions-of-js.png" alt="10-Days-of-Javascript-Solutions-Badge" width="400">
     </a>
 </p>
 
