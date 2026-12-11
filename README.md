@@ -17,11 +17,11 @@
 <h1>Hackerrank 10 Days of JavaScript Solutions</h1>
 
 
-<p align="center">
-    <a href="https://www.hackerrank.com">  <!-- /profile/itsmdsamiulislam -->
+<!-- <p align="center">
+    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam">
         <img src="./assets/images/hackerrank-icon-96.png" alt="Hackerrank">
     </a>
-</p>
+</p> -->
 
 
 <h2>Description</h2>
