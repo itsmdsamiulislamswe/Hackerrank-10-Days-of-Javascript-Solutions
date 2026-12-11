@@ -80,6 +80,12 @@
 
 
 
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=Hackerrank-10-Days-of-Javascript-Solutions&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Activity Chart" />
+</p>
+
+
+
 <h3 align="center">☕ Find Me Online</h3>
 <p align="center">
     <a href="https://www.linkedin.com/in/itsmdsamiulislamswe" target="_blank">
@@ -88,7 +94,7 @@
     <a href="https://discord.gg/itsmdsamiulislamswe" target="_blank">
         <img src="./assets/social-icons/discord-icon-96.png" height="40" width="40" alt="Discord"/>
     </a>
-    <a href="https://www.hackerrank.com" target="_blank">  <!-- /profile/itsmdsamiulislam -->
+    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam" target="_blank">
         <img src="./assets/social-icons/hackerrank-icon-96.png" height="40" width="40" alt="Hackerrank"/>
     </a>
     <a href="https://leetcode.com/u/itsmdsamiulislamswe" target="_blank">
