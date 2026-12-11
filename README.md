@@ -67,8 +67,8 @@
 | Day 7 | [Regular Expressions I](https://www.hackerrank.com/challenges/js10-regexp-1/problem) | [Solution](day-07/regular-expressions-i/regular-expressions-i.js) | 15 |
 | Day 7 | [Regular Expressions II](https://www.hackerrank.com/challenges/js10-regexp-2/problem) | [Solution](day-07/regular-expressions-ii/regular-expressions-ii.js) | 15 |
 | Day 7 | [Regular Expressions III](https://www.hackerrank.com/challenges/js10-regexp-3/problem) | [Solution](day-07/regular-expressions-iii/regular-expressions-iii.js) | 15 |
-| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | [Solution](day-08) | 20 |
-| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | [Solution](day-08) | 25 |
+| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | [Solution](day-08/create-a-button) | 20 |
+| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | [Solution](day-08/buttons-conteiner) | 25 |
 | Day 9 | [Binary Calculator](https://www.hackerrank.com/challenges/js10-binary-calculator?hr_b=1) | [Solution](day-09) | 30 |
 
 
