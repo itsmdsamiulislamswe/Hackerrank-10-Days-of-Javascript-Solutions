@@ -15,9 +15,3 @@ function factorial(n) {
     }
     return result;
 }
-
-function main() {
-    const n = +(readLine());
-    
-    console.log(factorial(n));
-}

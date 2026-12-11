@@ -30,9 +30,3 @@ function getLetter(s) {
     
     return letter;
 }
-
-function main() {
-    const s = readLine();
-    
-    console.log(getLetter(s));
-}
