@@ -43,33 +43,33 @@
 <p>The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
 
 
-| Day |  Challenge | Solution | Points |
-| --- | --- | --- | :---: |
-| Day 0 | [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | [Solution](day-00/hello-world/hello-world.js) | 10 |
-| Day 0 | [Data Types](https://www.hackerrank.com/challenges/js10-data-types/problem) | [Solution](day-00/data-types/data-types.js) | 10 |
-| Day 1 | [Arithmetic Operators](https://www.hackerrank.com/challenges/js10-arithmetic-operators/problem) | [Solution](day-01/arithmetic-operators/arithmetic-operators.js) | 10 |
-| Day 1 | [Functions](https://www.hackerrank.com/challenges/js10-function/problem) | [Solution](day-01/functions/functions.js) | 10 |
-| Day 1 | [Let and Const](https://www.hackerrank.com/challenges/js10-let-and-const/problem) | [Solution](day-01/let-and-const/let-and-const.js) | 10 |
-| Day 2 | [Conditional Statements: If-Else](https://www.hackerrank.com/challenges/js10-if-else/problem) | [Solution](day-02/conditional-statements-if-else/conditional-statements-if-else.js) | 10 |
-| Day 2 | [Conditional Statements: Switch](https://www.hackerrank.com/challenges/js10-switch/problem) | [Solution](day-02/conditional-statements-switch/conditional-statements-switch.js) | 10 |
-| Day 2 | [Loops](https://www.hackerrank.com/challenges/js10-loops/problem) | [Solution](day-02/loops/loops.js) | 10 |
-| Day 3 | [Arrays](https://www.hackerrank.com/challenges/js10-arrays/problem) | [Solution](day-03/arrays/arrays.js) | 15 |
-| Day 3 | [Try, Catch, and Finally](https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem) | [Solution](day-03/try-catch-and-finally/try-catch-and-finally.js) | 15 |
-| Day 3 | [Throw](https://www.hackerrank.com/challenges/js10-throw/problem) | [Solution](day-03/throw/throw.js) | 15 |
-| Day 4 | [Create a Rectangle Object](https://www.hackerrank.com/challenges/js10-objects/problem) | [Solution](day-04/create-a-rectangle-object/create-a-rectangle-object.js) | 15 |
-| Day 4 | [Count Objects](https://www.hackerrank.com/challenges/js10-count-objects/problem) | [Solution](day-04/count-objects/count-objects.js) | 15 |
-| Day 4 | [Classes](https://www.hackerrank.com/challenges/js10-class/problem) | [Solution](day-04/classes/classes.js) | 15 |
-| Day 5 | [Inheritance](https://www.hackerrank.com/challenges/js10-inheritance/problem) | [Solution](day-05/inheritance/inheritance.js) | 15 |
-| Day 5 | [Template Literals](https://www.hackerrank.com/challenges/js10-template-literals/problem) | [Solution](day-05/template-literals/template-literals.js) | 15 |
-| Day 5 | [Arrow Functions](https://www.hackerrank.com/challenges/js10-arrows/problem) | [Solution](day-05/arrow-functions/arrow-functions.js) | 15 |
-| Day 6 | [Bitwise Operators](https://www.hackerrank.com/challenges/js10-bitwise/problem) | [Solution](day-06/bitwise-operaters/bitwise-operaters.js) | 15 |
-| Day 6 | [JavaScript Dates](https://www.hackerrank.com/challenges/js10-date/problem) | [Solution](day-06/javascript-dates/javascript-dates.js) | 15 |
-| Day 7 | [Regular Expressions I](https://www.hackerrank.com/challenges/js10-regexp-1/problem) | [Solution](day-07/regular-expressions-i/regular-expressions-i.js) | 15 |
-| Day 7 | [Regular Expressions II](https://www.hackerrank.com/challenges/js10-regexp-2/problem) | [Solution](day-07/regular-expressions-ii/regular-expressions-ii.js) | 15 |
-| Day 7 | [Regular Expressions III](https://www.hackerrank.com/challenges/js10-regexp-3/problem) | [Solution](day-07/regular-expressions-iii/regular-expressions-iii.js) | 15 |
-| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | [Solution](day-08/create-a-button) | 20 |
-| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | [Solution](day-08/buttons-conteiner) | 25 |
-| Day 9 | [Binary Calculator](https://www.hackerrank.com/challenges/js10-binary-calculator?hr_b=1) | [Solution](day-09) | 30 |
+| Day |  Challenge | Difficulty Level | Points | Solution |
+| --- | --- | :---: | :---: | --- |
+| Day 0 | [Hello, World!](https://www.hackerrank.com/challenges/js10-hello-world/problem) | Easy | 10 | [Solution](day-00/hello-world/hello-world.js) |
+| Day 0 | [Data Types](https://www.hackerrank.com/challenges/js10-data-types/problem) | Easy | 10 | [Solution](day-00/data-types/data-types.js) |
+| Day 1 | [Arithmetic Operators](https://www.hackerrank.com/challenges/js10-arithmetic-operators/problem) | Easy | 10 | [Solution](day-01/arithmetic-operators/arithmetic-operators.js) |
+| Day 1 | [Functions](https://www.hackerrank.com/challenges/js10-function/problem) | Easy | 10 | [Solution](day-01/functions/functions.js) |
+| Day 1 | [Let and Const](https://www.hackerrank.com/challenges/js10-let-and-const/problem) | Easy | 10 | [Solution](day-01/let-and-const/let-and-const.js) |
+| Day 2 | [Conditional Statements: If-Else](https://www.hackerrank.com/challenges/js10-if-else/problem) | Easy | 10 | [Solution](day-02/conditional-statements-if-else/conditional-statements-if-else.js) |
+| Day 2 | [Conditional Statements: Switch](https://www.hackerrank.com/challenges/js10-switch/problem) | Easy | 10 | [Solution](day-02/conditional-statements-switch/conditional-statements-switch.js) |
+| Day 2 | [Loops](https://www.hackerrank.com/challenges/js10-loops/problem) | Easy | 10 | [Solution](day-02/loops/loops.js) |
+| Day 3 | [Arrays](https://www.hackerrank.com/challenges/js10-arrays/problem) | Easy | 15 | [Solution](day-03/arrays/arrays.js) |
+| Day 3 | [Try, Catch, and Finally](https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem) | Easy | 15 | [Solution](day-03/try-catch-and-finally/try-catch-and-finally.js) |
+| Day 3 | [Throw](https://www.hackerrank.com/challenges/js10-throw/problem) | Easy | 15 | [Solution](day-03/throw/throw.js) |
+| Day 4 | [Create a Rectangle Object](https://www.hackerrank.com/challenges/js10-objects/problem) | Easy | 15 | [Solution](day-04/create-a-rectangle-object/create-a-rectangle-object.js) |
+| Day 4 | [Count Objects](https://www.hackerrank.com/challenges/js10-count-objects/problem) | Easy | 15 | [Solution](day-04/count-objects/count-objects.js) |
+| Day 4 | [Classes](https://www.hackerrank.com/challenges/js10-class/problem) | Easy | 15 | [Solution](day-04/classes/classes.js) |
+| Day 5 | [Inheritance](https://www.hackerrank.com/challenges/js10-inheritance/problem) | Easy | 15 | [Solution](day-05/inheritance/inheritance.js) |
+| Day 5 | [Template Literals](https://www.hackerrank.com/challenges/js10-template-literals/problem) | Easy | 15 | [Solution](day-05/template-literals/template-literals.js) |
+| Day 5 | [Arrow Functions](https://www.hackerrank.com/challenges/js10-arrows/problem) | Easy | 15 | [Solution](day-05/arrow-functions/arrow-functions.js) |
+| Day 6 | [Bitwise Operators](https://www.hackerrank.com/challenges/js10-bitwise/problem) | Easy | 15 | [Solution](day-06/bitwise-operaters/bitwise-operaters.js) |
+| Day 6 | [JavaScript Dates](https://www.hackerrank.com/challenges/js10-date/problem) | Easy | 15 | [Solution](day-06/javascript-dates/javascript-dates.js) |
+| Day 7 | [Regular Expressions I](https://www.hackerrank.com/challenges/js10-regexp-1/problem) | Easy | 15 | [Solution](day-07/regular-expressions-i/regular-expressions-i.js) |
+| Day 7 | [Regular Expressions II](https://www.hackerrank.com/challenges/js10-regexp-2/problem) | Easy | 15 | [Solution](day-07/regular-expressions-ii/regular-expressions-ii.js) |
+| Day 7 | [Regular Expressions III](https://www.hackerrank.com/challenges/js10-regexp-3/problem) | Easy | 15 | [Solution](day-07/regular-expressions-iii/regular-expressions-iii.js) |
+| Day 8 | [Create a Button](https://www.hackerrank.com/challenges/js10-create-a-button?hr_b=1) | Easy | 20 | [Solution](day-08/create-a-button) |
+| Day 8 | [Buttons Container](https://www.hackerrank.com/challenges/js10-buttons-container/problem) | Easy | 25 | [Solution](day-08/buttons-conteiner) |
+| Day 9 | [Binary Calculator](https://www.hackerrank.com/challenges/js10-binary-calculator?hr_b=1) | Medium | 30 | [Solution](day-09) |
 
 
 
