@@ -18,7 +18,7 @@
 
 
 <p align="center">
-    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam">
+    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam" target="_blank">
         <img src="./assets/images/hackerrank-10-days-of-javascript-banner.png" alt="Hackerrank">
     </a>
 </p>
@@ -34,13 +34,13 @@
 
 
 <p align="center">
-    <a href="https://www.hackerrank.com">
+    <a href="https://www.hackerrank.com/profile/itsmdsamiulislam" target="_blank">
         <img src="./assets/badges/hackerrank-10-days-solutions-of-js.png" alt="10-Days-of-Javascript-Solutions-Badge" width="400">
     </a>
 </p>
 
 
-<p>The following table provides a structured, ordered list of complete solutions, clean code implementations, and practical notes for each challenge.</p>
+<p>Organized chronologically from Day 0 to Day 9, the following table provides complete solutions, clean ES6+ implementations, and concise learning notes for every challenge in the 10 Days of JavaScript track.</p>
 
 
 | Day |  Challenge | Difficulty Level | Points | Solution |
